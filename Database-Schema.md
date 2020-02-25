@@ -1,4 +1,4 @@
-Users
+### Users
 
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
@@ -14,7 +14,7 @@ Users
 * Has one store
 
 
-Products
+### Products
 
 | Column Name | Data Type | Details                                |
 |-------------|-----------|----------------------------------------|
@@ -32,7 +32,7 @@ Products
 * Belongs to seller, through store
 
 
-Store
+### Store
 
 | Column Name | Data Type | Details                                |
 |-------------|-----------|----------------------------------------|
@@ -45,7 +45,7 @@ Store
 * Belongs to seller (user class)
 
 
-Cart Items
+### Cart Items
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -60,7 +60,7 @@ Cart Items
 * Belongs to cart
 
 
-Cart 
+### Cart 
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -73,7 +73,7 @@ Cart
 
 
 
-Category
+### Category
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
