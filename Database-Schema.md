@@ -13,7 +13,7 @@
 
 * has_one :cart
 * has_one :store
-* has_many :reviews
+* has_many :authored_reviews
 * has_many :liked_products
 * has_many :liked_stores
 
