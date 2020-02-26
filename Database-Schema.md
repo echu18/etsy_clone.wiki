@@ -18,7 +18,8 @@
 * has_many :liked_stores
 
 
-
+<br>
+<br>
 
 
 ### `Products`
@@ -41,6 +42,9 @@
 * has_many :likes, :as => :likeable
 
 
+<br>
+<br>
+
 
 ### `Store`
 
@@ -57,6 +61,8 @@
 * has_many :likes, :as => :likeable
 
 
+<br>
+<br>
 
 
 ### ` Cart `
@@ -74,6 +80,11 @@
 * belongs_to :product
 
 
+<br>
+<br>
+
+
+
 
 ### `Reviews`
 
@@ -87,9 +98,12 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-belongs_to :user 
-belongs_to :product
+* belongs_to :user 
+* belongs_to :product
 
+
+<br>
+<br>
 
 
 ### `Categories` (Bonus)
@@ -102,6 +116,10 @@ belongs_to :product
 | updated_at  | datetime  | not null              |
 
 * has_many :products
+
+
+<br>
+<br>
 
 
 
