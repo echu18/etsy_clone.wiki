@@ -7,11 +7,18 @@
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
+| store_id   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-* Has one cart
-* Has one store
+* has_one :cart
+* has_one :store
+* has_many :reviews
+* has_many :liked_products
+* has_many :liked_stores
+
+
+
 
 
 ### `Products`
@@ -27,9 +34,12 @@
 | created_at  | datetime  | not null                               |
 | updated_at  | datetime  | not null                               |
 
-* Belongs to category
-* Belongs to store
-* Belongs to seller, through store
+* belongs_to :category
+* belongs_to :store
+* belongs_to :seller, through :store
+* has_many :carts
+* has_many :likes, :as => :likeable
+
 
 
 ### `Store`
@@ -42,22 +52,11 @@
 | created_at  | datetime  | not null                               |
 | updated_at  | datetime  | not null                               |
 
-* Belongs to seller (user class)
+* belongs_to :seller, foreign_key: :seller_id, class_name: :User 
+* has_many :products
+* has_many :likes, :as => :likeable
 
 
-### `Cart Items`
-
-| Column Name | Data Type | Details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| cart_id     | integer   | not null, indexed, foreign key |
-| product_id  | integer   | not null, foreign key          |
-| quantity    | integer   | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-
-* Belongs to product
-* Belongs to cart
 
 
 ### ` Cart `
@@ -66,14 +65,34 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
+| product_id  | integer   | not null, foreign key          |
+| quantity    | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* Belongs to user
+* belongs_to :user 
+* belongs_to :product
 
 
 
-### `Category`
+### `Reviews`
+
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| title       | string    | not null              |
+| body        | text      | not null              |
+| author_id   | integer   | not null, foreign key |
+| rating      | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+belongs_to :user 
+belongs_to :product
+
+
+
+### `Categories` (Bonus)
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
@@ -82,4 +101,17 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
+* has_many :products
+
+
+
+### `Likes` (Bonus)
+
+| Column Name   | Data Type | Details  |
+|---------------|-----------|----------|
+| id            | integer   | not null |
+| likeable_type | string    | not null |
+| likeable_id   | integer   | not null |
+
+* belongs_to :likeable, :polymorphic => true
 
