@@ -100,6 +100,7 @@
 * belongs_to :user 
 * belongs_to :product
 
+Note: Reviews on Etsy website do not have titles
 
 <br>
 <br>
