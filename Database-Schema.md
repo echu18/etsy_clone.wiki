@@ -46,7 +46,7 @@
 <br>
 
 
-### `Stores` (will likely remove)
+### `Stores` (will likely remove) (seller name + photo?)
 
 | Column Name | Data Type | Details                                |
 |-------------|-----------|----------------------------------------|
