@@ -7,7 +7,7 @@
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
-| store_id   | string    | not null, indexed, unique |
+| store_id   | string    | not null, indexed, unique | (will likely remove)
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
@@ -46,7 +46,7 @@
 <br>
 
 
-### `Stores`
+### `Stores` (will likely remove)
 
 | Column Name | Data Type | Details                                |
 |-------------|-----------|----------------------------------------|
