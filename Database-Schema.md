@@ -65,7 +65,7 @@
 <br>
 
 
-### ` Carts `
+### ` Cart Items `
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
