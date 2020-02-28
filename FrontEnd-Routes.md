@@ -27,6 +27,10 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `LikedProductsComponent`
     * `ProductIndexItem`
 
+* `/products/:productId`
+  * `ProductInfoComponent`
+  * `CartSidebarComponent`
+
 * `/users/:userId/cart`
   * `CartItemsComponent` (display all cart items, price, qty, checkout)
 
