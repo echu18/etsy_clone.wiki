@@ -3,13 +3,14 @@ Components are organized as follows:
 * `Root`
   * `App`
     * `NavBar` (Logo, categories, user profile/login, search bar)
-    * (main component goes here)
+    * (main component)
     * `Footer`
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 * `/`
   * `Splash`
+    * `ProductIndexItem`
 
 * `/login`
   * `SessionForm`
@@ -17,20 +18,19 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/signup`
   * `SessionForm`
 
-* `/feed`
-  * `ChirpIndex`
-    * `ChirpIndexItem`
+* `/search`
+  * `SearchResultComponent`
+    * `ProductIndexItem`
 
 * `/users/:userId`
-  * `ProfileComponent`
-  * `ChirpIndex`
-    * `ChirpIndexItem`
+  * `UserProfileComponent`
+  * `LikedProductsComponent`
+    * `ProductIndexItem`
 
-* `/chirps/new`
-  * `ChirpForm`
+* `/users/:userId/cart`
+  * `CartItemsComponent` (display all cart items, price, qty, checkout)
 
-* `/chirps/:chirpId`
-  * `ChirpShow`
+* `/category/:categoryId`
+  * `SearchResultComponent`
+    * `ProductIndexItem`
 
-* `/chirps/:chirpId/edit`
-  * `ChirpForm`
