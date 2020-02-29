@@ -7,7 +7,7 @@
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
-| store_id   | string    | not null, indexed, unique | (will likely remove)
+| store_id   | string    |  | (will likely remove)
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
@@ -73,6 +73,7 @@
 | user_id     | integer   | not null, indexed, foreign key |
 | product_id  | integer   | not null, foreign key          |
 | quantity    | integer   | not null                       |
+| fulfilled   | boolean   | not null 
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
@@ -116,6 +117,17 @@ Note: Reviews on Etsy website do not have titles
 | updated_at  | datetime  | not null              |
 
 * has_many :products
+
+
+### `Taggings` (Bonus) - joins table between product and categories
+
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| product_id  | integer   |                       |
+| category_id | integer   |                       |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 
 <br>
