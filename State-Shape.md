@@ -28,7 +28,7 @@
                 description: "Practice and making mistakes is the best way to develop your own signature style...",
                 price: 30.00,
                 store_id: 17,
-                category_id: 22      
+                categories: [22]      
                 },
             54: {
                 id: 54,
@@ -36,7 +36,7 @@
                 description: "You can get your leather journal with OR without engraved initials, name, or date!",
                 price: 35.00,
                 store_id: 18,
-                category_id: 23    
+                categories: [23, 52, 19]    
                 },
             55: {
                 id: 55,
@@ -44,7 +44,7 @@
                 description: "This necklace would make the perfect gift for yourself or someone else.",
                 price: 61.00,
                 store_id: 19,
-                category_id: 24      
+                categories: [24, 12]      
                 },
             },
         stores: {
