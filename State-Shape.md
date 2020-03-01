@@ -5,16 +5,19 @@
             1: {
                 id: 1,
                 username: "crafty123",
+                email: "crafty123mail@yahoo.com",
                 authored_reviews: [1, 3],
                 },
             2: {
                 id: 2,
                 username: "scrapbook_lemons",
+                email: "lemontree@gmail.com",
                 authored_reviews: [2, 5],
                 },
             3: {
                 id: 3,
                 username: "red_rover",
+                email: "fuzzynotebook@gmail.com",
                 authored_reviews: [4],
                 }
             },
