@@ -4,7 +4,7 @@
 ## API Endpoints
 ### Users
 
-* `GET /api/users/:userId` - returns the user profile
+* `GET /api/users/:user_id` - returns the user profile
 * `POST /api/users` - sign up
 
 
@@ -15,13 +15,13 @@
 
 ### Products
 * `GET /api/products` - returns relevant products (filtered by data/params)
-* `GET /api/products/:productId` - returns product
+* `GET /api/products/:product_id` - returns product
 
 ### Cart Items
-* `GET /api/:userId/cartItems` - returns all of a user's cart items
-* `POST /api/:userId/cartItems` - adds item to cart
-* `PATCH /api/:userId/cartItems/:productId` - edit item in cart
-* `DELETE /api/:userId/cartItems/:productId` - remove a cart item
+* `GET /api/:user_id/cart_items` - returns all of a user's cart items
+* `POST /api/:user_id/cart_items` - adds item to cart
+* `PATCH /api/:user_id/cart_items/:product_id` - edit item in cart
+* `DELETE /api/:user_id/cart_items/:product_id` - remove a cart item
 
 
 ### Likes (bonus - WIP)
