@@ -6,18 +6,21 @@
                 id: 1,
                 username: "crafty123",
                 email: "crafty123mail@yahoo.com",
+                store_name: "WheatStudios",
                 authored_reviews: [1, 3],
                 },
             2: {
                 id: 2,
                 username: "scrapbook_lemons",
                 email: "lemontree@gmail.com",
+                store_name: "ScrapbookLemons",
                 authored_reviews: [2, 5],
                 },
             3: {
                 id: 3,
                 username: "red_rover",
                 email: "fuzzynotebook@gmail.com",
+                store_name: "TXDesigns",
                 authored_reviews: [4],
                 }
             },
@@ -47,24 +50,7 @@
                 categories: [24, 12]      
                 },
             },
-        stores: {
-            17: {
-                id: 17,
-                name: "HandLetteredWords",
-                seller_id: 1
-            },
-            18: {
-                id: 18,
-                name: "LeafAndPine",
-                seller_id: 2
-                },
-            17: {
-                id: 17,
-                name: "GoldenGlitter",
-                seller_id: 3
-                },
-            },
-        carts: {
+        cart_items: {
             92: {
                 id: 92,
                 user_id: 1,
@@ -89,18 +75,21 @@
                     id: 11,
                     body: "Very happy with my purchase!",
                     author_id: 11,
+                    product_id: 53,
                     rating: 5
                     },
                 23: {
                     id: 23,
                     body: "Super cute! Seller was very patient & kind with me, very fast shipping!",
-                    author_id: 1,
+                    author_id: 1, 
+                    product_id: 54,
                     rating: 5
                 },
                 82: {
                     id: 82,
                     body: "Wow! I put this on the wall in my home office. I love it!!",
                     author_id: 1,
+                    product_id: 55,
                     rating: 4
                 },
             },
