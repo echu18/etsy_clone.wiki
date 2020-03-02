@@ -1,6 +1,6 @@
-### `Users`
+### `users`
 
-| Column Name     | Data Type | Details                   |
+| Column Name    |  Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
@@ -12,17 +12,16 @@
 | updated_at      | datetime  | not null                  |
 
 * has_one :cart
-* has_one :store
+* has_many :products
 * has_many :authored_reviews
 * has_many :liked_products
-* has_many :liked_stores
 
 
 <br>
 <br>
 
 
-### `Products`
+### `products`
 
 | Column Name | Data Type | Details                                |
 |-------------|-----------|----------------------------------------|
@@ -36,16 +35,16 @@
 | updated_at  | datetime  | not null                               |
 
 * belongs_to :category
-* belongs_to :store
-* belongs_to :seller, through :store
+* belongs_to :seller
 * has_many :carts
+* has_many :reviews
 * has_many :likes, :as => :likeable
 
 
 <br>
 <br>
 
-### ` Cart Items `
+### ` cart_items `
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -67,13 +66,14 @@
 
 
 
-### `Reviews`
+### `reviews`
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | body        | text      | |
 | author_id   | integer   | not null, foreign key |
+| product_id  | integer   | not null, foreign key |
 | rating      | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
@@ -87,7 +87,7 @@ Note: Reviews on Etsy website do not have titles
 <br>
 
 
-### `Categories` (Bonus)
+### `categories` (Bonus)
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
@@ -99,7 +99,7 @@ Note: Reviews on Etsy website do not have titles
 * has_many :products
 
 
-### `Taggings` (Bonus) - joins table between product and categories
+### `taggings` (Bonus) - joins table between product and categories
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
@@ -115,7 +115,7 @@ Note: Reviews on Etsy website do not have titles
 
 
 
-### `Likes` (Bonus)
+### `likes` (Bonus)
 
 | Column Name   | Data Type | Details  |
 |---------------|-----------|----------|
