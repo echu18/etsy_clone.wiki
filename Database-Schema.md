@@ -7,7 +7,7 @@
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
-| store_id   | integer    |  | (will likely remove)
+| store_name   | string    |  | (will likely remove)
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
@@ -30,7 +30,7 @@
 | name        | string    | not null, indexed, unique              |
 | description | text      | not null                               |
 | price       | decimal   | not null                               |
-| store_id    | integer   | not null, foreign key                  |
+| seller_id    | integer   | not null, foreign key                  |
 | category_id | integer   | not null, indexed, unique, foreign key |
 | created_at  | datetime  | not null                               |
 | updated_at  | datetime  | not null                               |
@@ -44,26 +44,6 @@
 
 <br>
 <br>
-
-
-### `Stores` (will likely remove) (seller name + photo?)
-
-| Column Name | Data Type | Details                                |
-|-------------|-----------|----------------------------------------|
-| id          | integer   | not null, primary key                  |
-| name        | string    | not null, indexed, unique, foreign key |
-| seller_id   | integer   | not null, indexed, unique, foreign key |
-| created_at  | datetime  | not null                               |
-| updated_at  | datetime  | not null                               |
-
-* belongs_to :seller, foreign_key: :seller_id, class_name: :User 
-* has_many :products
-* has_many :likes, :as => :likeable
-
-
-<br>
-<br>
-
 
 ### ` Cart Items `
 
