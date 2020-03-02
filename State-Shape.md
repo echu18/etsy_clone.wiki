@@ -50,7 +50,7 @@
                 categories: [24, 12]      
                 },
             },
-        cart_items: {
+        cartItems: {
             92: {
                 id: 92,
                 userId: 1,
