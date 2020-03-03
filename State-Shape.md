@@ -6,22 +6,19 @@
                 id: 1,
                 username: "crafty123",
                 email: "crafty123mail@yahoo.com",
-                storeName: "WheatStudios",
-                authoredReviews: [1, 3],
+                storeName: "WheatStudios"
                 },
             2: {
                 id: 2,
                 username: "scrapbooklemons",
                 email: "lemontree@gmail.com",
                 storeName: "ScrapbookLemons",
-                authoredReviews: [2, 5],
                 },
             3: {
                 id: 3,
                 username: "red_rover",
                 email: "fuzzynotebook@gmail.com",
                 storeName: "TXDesigns",
-                authoredReviews: [4],
                 }
             },
         products: {
@@ -31,7 +28,6 @@
                 description: "Practice and making mistakes is the best way to develop your own signature style...",
                 price: 30.00,
                 storeId: 17,
-                categories: [22]      
                 },
             54: {
                 id: 54,
@@ -39,16 +35,13 @@
                 description: "You can get your leather journal with OR without engraved initials, name, or date!",
                 price: 35.00,
                 storeId: 18,
-                categories: [23, 52, 19]    
                 },
             55: {
                 id: 55,
                 name: "Hand Forged Initials Necklace",
                 description: "This necklace would make the perfect gift for yourself or someone else.",
                 price: 61.00,
-                storeId: 19,
-                categories: [24, 12]      
-                },
+                storeId: 19}
             },
         cartItems: {
             92: {
