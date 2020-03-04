@@ -26,7 +26,7 @@
 | Column Name | Data Type | Details                                |
 |-------------|-----------|----------------------------------------|
 | id          | integer   | not null, primary key                  |
-| name        | string    | not null, indexed, unique              |
+| name        | string    | not null, indexed,        |
 | description | text      | not null                               |
 | price       | decimal   | not null                               |
 | seller_id    | integer   | not null, foreign key                  |
