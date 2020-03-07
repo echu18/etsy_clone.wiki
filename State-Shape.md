@@ -27,21 +27,21 @@
                 name: "Calligraphy Kit",
                 description: "Practice and making mistakes is the best way to develop your own signature style...",
                 price: 30.00,
-                storeId: 17,
+                sellerId: 17,
                 },
             54: {
                 id: 54,
                 name: "Personalized Leather Notebook",
                 description: "You can get your leather journal with OR without engraved initials, name, or date!",
                 price: 35.00,
-                storeId: 18,
+                sellerId: 18,
                 },
             55: {
                 id: 55,
                 name: "Hand Forged Initials Necklace",
                 description: "This necklace would make the perfect gift for yourself or someone else.",
                 price: 61.00,
-                storeId: 19}
+                sellerId: 19}
             },
         cartItems: {
             92: {
