@@ -1,6 +1,6 @@
-Welcome to the etsy_clone wiki!
+Welcome to the Memesy wiki!
 
-[Link to etsy_clone](https://fullstack-echu18.herokuapp.com/)
+[Link to Memesy](https://fullstack-echu18.herokuapp.com/)
 
 Links:
 * [MVP List](https://github.com/echu18/etsy_clone/wiki/MVP-List)
